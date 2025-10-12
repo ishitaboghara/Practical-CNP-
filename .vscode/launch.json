@@ -1,0 +1,43 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Date Server",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/date_server.py",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run Date Client",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/date_client.py",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run Echo Server",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/echo_server.py",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run Echo Client",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/echo_client.py",
+      "console": "integratedTerminal"
+    }
+  ],
+  "compounds": [
+    {
+      "name": "Date Server + Client",
+      "configurations": ["Run Date Server", "Run Date Client"]
+    },
+    {
+      "name": "Echo Server + Client",
+      "configurations": ["Run Echo Server", "Run Echo Client"]
+    }
+  ]
+}
